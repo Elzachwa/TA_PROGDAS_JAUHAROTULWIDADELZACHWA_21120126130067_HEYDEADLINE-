@@ -1,0 +1,1516 @@
+{
+    "profile": {
+        "name": "Wida",
+        "gender": "Mbak",
+        "custom_reply": "ada deh"
+    },
+    "points": 625,
+    "furniture_levels": {
+        "kasur": 3,
+        "lemari": 2,
+        "meja": 3,
+        "kursi": 2,
+        "pintu": 2,
+        "jendela": 2,
+        "rak": 2
+    },
+    "owned_outfits": [
+        "default",
+        "hoodie_oren",
+        "piyama_bintang",
+        "almamater"
+    ],
+    "equipped_outfit": "almamater",
+    "active_tasks": [
+        {
+            "id": 1795692378340,
+            "title": "Tugas Akhir Praktikum",
+            "description": "Mengerjakan tugas penutup praktikum pemrograman dasar",
+            "created_at": "2026-11-26 18:26",
+            "deadline": "2026-12-05 23:59",
+            "priority": 3,
+            "cat_color": "Cokelat Tabby",
+            "subtasks": [
+                {
+                    "text": "Menyempurnakan Program game secepat mungkin",
+                    "done": false
+                },
+                {
+                    "text": "Mempelajari kode kode nya dan Membuat video Demo",
+                    "done": false
+                },
+                {
+                    "text": "Asistensi, responsi dan membuat makalah",
+                    "done": false
+                }
+            ],
+            "subtasks_defined": true
+        },
+        {
+            "id": 1795692831064,
+            "title": "PKM-RE",
+            "description": "Mengerjakan tugas PKM untuk tambahan nilai UAS TI",
+            "created_at": "2026-11-26 18:33",
+            "deadline": "2026-12-03 22:00",
+            "priority": 3,
+            "cat_color": "Kuning-Oren",
+            "subtasks": [
+                {
+                    "text": "Mencari isi dari bab 2 3 4",
+                    "done": true
+                },
+                {
+                    "text": "Mengerjakan Bab 2 3 4",
+                    "done": true
+                },
+                {
+                    "text": "Review akhir dan EYD V",
+                    "done": false
+                }
+            ],
+            "subtasks_defined": true
+        },
+        {
+            "id": 1795693032002,
+            "title": "Tugas Fisika (soon)",
+            "description": "Tugas fisika minggu kemarin 20 Nov, belum dikirim",
+            "created_at": "2026-11-26 18:37",
+            "deadline": "2026-12-04 13:00",
+            "priority": 4,
+            "cat_color": "Cokelat Tabby",
+            "subtasks": [
+                {
+                    "text": "Menulis soal nya",
+                    "done": false
+                },
+                {
+                    "text": "Mencari Jawabannya",
+                    "done": false
+                },
+                {
+                    "text": "Menulis Jawaban serta mereview jawaban",
+                    "done": false
+                }
+            ],
+            "subtasks_defined": true
+        },
+        {
+            "id": 1795693317541,
+            "title": "Bahasa Inggris",
+            "description": "Menulis AI kita di buku tulis ungu untuk UAS menulis 250 kata kayanya 2 soal jadi 500 kata",
+            "created_at": "2026-11-26 18:41",
+            "deadline": "2026-12-07 07:00",
+            "priority": 4,
+            "cat_color": "Oranye",
+            "subtasks": [
+                {
+                    "text": "Mencari daftar kosakata yang sulit",
+                    "done": false
+                },
+                {
+                    "text": "Menuliskan daftar kosakata yang sulit",
+                    "done": false
+                },
+                {
+                    "text": "menulis cerita sebagai contoh menggunakan format",
+                    "done": false
+                }
+            ],
+            "subtasks_defined": true
+        },
+        {
+            "id": 1795797571175,
+            "title": "Cheatsheet Rangkaian Listrik",
+            "description": "Buat uas di 1 lembar hvs",
+            "created_at": "2026-11-27 23:39",
+            "deadline": "2026-12-07 07:00",
+            "priority": 3,
+            "cat_color": "Hitam",
+            "subtasks": [
+                {
+                    "text": "mengetahui materi RL apa saja",
+                    "done": false
+                },
+                {
+                    "text": "mengumpulkannya menjadi satu",
+                    "done": false
+                },
+                {
+                    "text": "menuliskan ke kertas hvs",
+                    "done": false
+                }
+            ],
+            "subtasks_defined": true
+        },
+        {
+            "id": 1796133890757,
+            "title": "Tuprak",
+            "description": "Tugas praktikum",
+            "created_at": "2026-12-01 21:04",
+            "deadline": "2026-12-02 20:58",
+            "priority": 3,
+            "cat_color": "Putih",
+            "custom_reply": "sudah tau",
+            "subtasks": [
+                {
+                    "text": "Menulis materi pertama",
+                    "done": true
+                },
+                {
+                    "text": "Menulis materi kedua",
+                    "done": true
+                },
+                {
+                    "text": "Mengerjakan PR/soal",
+                    "done": false
+                }
+            ],
+            "subtasks_defined": true
+        },
+        {
+            "id": 1796142140715,
+            "title": "ll",
+            "description": "ll",
+            "created_at": "2026-12-01 23:22",
+            "deadline": "2026-12-02 23:22",
+            "priority": 1,
+            "cat_color": "Abu-abu",
+            "custom_reply": "semoga",
+            "subtasks": [
+                {
+                    "text": "Menulis materi pertama",
+                    "done": true
+                },
+                {
+                    "text": "Membuka media belajar",
+                    "done": true
+                },
+                {
+                    "text": "Mengerjakan PR/soal",
+                    "done": false
+                }
+            ],
+            "subtasks_defined": true
+        },
+        {
+            "id": 1796197996435,
+            "title": "Kalkulus",
+            "description": "memngerjakn soal",
+            "created_at": "2026-12-02 14:53",
+            "deadline": "2026-12-07 23:59",
+            "priority": 2,
+            "cat_color": "Putih",
+            "custom_reply": "ada deh",
+            "subtasks": [
+                {
+                    "text": "Menulis materi pertama",
+                    "done": true
+                },
+                {
+                    "text": "Menulis materi kedua",
+                    "done": false
+                },
+                {
+                    "text": "Mengerjakan PR/soal",
+                    "done": false
+                }
+            ],
+            "subtasks_defined": true
+        }
+    ],
+    "completed_tasks": [
+        {
+            "id": 1795669555220,
+            "title": "kalkulus lagi",
+            "description": "a",
+            "created_at": "2026-11-26 12:05",
+            "deadline": "2026-11-27 11:00",
+            "priority": 1,
+            "cat_color": "Kuning-Putih",
+            "subtasks": [
+                {
+                    "text": "ada",
+                    "done": true
+                },
+                {
+                    "text": "ada",
+                    "done": true
+                },
+                {
+                    "text": "ada",
+                    "done": true
+                }
+            ],
+            "subtasks_defined": true,
+            "completed_at": "2026-11-26 12:06",
+            "points_earned": 100
+        },
+        {
+            "id": 1795669659448,
+            "title": "Kalkulus 2",
+            "description": "esf",
+            "created_at": "2026-11-26 12:07",
+            "deadline": "2026-11-27 12:07",
+            "priority": 1,
+            "cat_color": "Cokelat Tabby",
+            "subtasks": [
+                {
+                    "text": "ssssskfajklvnerlv,sbbjrl",
+                    "done": true
+                },
+                {
+                    "text": "mvelvdndvn;d ;kn",
+                    "done": true
+                },
+                {
+                    "text": "fvdvsdfvs",
+                    "done": true
+                }
+            ],
+            "subtasks_defined": true,
+            "completed_at": "2026-11-26 12:08",
+            "points_earned": 100
+        },
+        {
+            "id": 1795669880321,
+            "title": "3",
+            "description": "Tidak ada deskripsi tambahan.",
+            "created_at": "2026-11-26 12:11",
+            "deadline": "2026-11-27 12:11",
+            "priority": 1,
+            "cat_color": "Siam",
+            "subtasks": [
+                {
+                    "text": "Mengambil buku dan alat tulis",
+                    "done": false
+                },
+                {
+                    "text": "Membuka media belajar",
+                    "done": false
+                },
+                {
+                    "text": "Menulis materinya",
+                    "done": false
+                }
+            ],
+            "subtasks_defined": true,
+            "completed_at": "2026-11-26 12:12",
+            "points_earned": 100
+        },
+        {
+            "id": 1795669789441,
+            "title": "Tugas Akhir",
+            "description": "Tugas penutup praktikum perograman dasar",
+            "created_at": "2026-11-26 12:09",
+            "deadline": "2026-11-27 12:09",
+            "priority": 3,
+            "cat_color": "Kuning-Oren",
+            "subtasks": [
+                {
+                    "text": "Mengambil buku dan alat tulis",
+                    "done": true
+                },
+                {
+                    "text": "Membuka media belajar",
+                    "done": false
+                },
+                {
+                    "text": "Menulis materinya",
+                    "done": false
+                }
+            ],
+            "subtasks_defined": true,
+            "completed_at": "2026-11-26 12:12",
+            "points_earned": 100
+        },
+        {
+            "id": 1795669840836,
+            "title": "1",
+            "description": "w",
+            "created_at": "2026-11-26 12:10",
+            "deadline": "2026-11-27 12:10",
+            "priority": 1,
+            "cat_color": "Putih",
+            "subtasks": [
+                {
+                    "text": "Menulis materi pertama",
+                    "done": false
+                },
+                {
+                    "text": "Menulis materi kedua",
+                    "done": false
+                },
+                {
+                    "text": "Mengerjakan PR/soal",
+                    "done": false
+                }
+            ],
+            "subtasks_defined": true,
+            "completed_at": "2026-11-26 12:17",
+            "points_earned": 100
+        },
+        {
+            "id": 1795669859326,
+            "title": "2",
+            "description": "Tidak ada deskripsi tambahan.",
+            "created_at": "2026-11-26 12:10",
+            "deadline": "2026-11-27 12:10",
+            "priority": 1,
+            "cat_color": "Hitam-Putih",
+            "subtasks": [
+                {
+                    "text": "Menulis materi pertama",
+                    "done": false
+                },
+                {
+                    "text": "Menulis materi kedua",
+                    "done": false
+                },
+                {
+                    "text": "Mengerjakan PR/soal",
+                    "done": false
+                }
+            ],
+            "subtasks_defined": true,
+            "completed_at": "2026-11-26 12:18",
+            "points_earned": 100
+        },
+        {
+            "id": 1795671083530,
+            "title": "belajar",
+            "description": "Tidak ada deskripsi tambahan.",
+            "created_at": "2026-11-26 12:31",
+            "deadline": "2026-11-27 12:31",
+            "priority": 1,
+            "cat_color": "Putih",
+            "subtasks": [
+                {
+                    "text": "Menulis materi pertama",
+                    "done": true
+                },
+                {
+                    "text": "Menulis materi kedua",
+                    "done": true
+                },
+                {
+                    "text": "Mengerjakan PR/soal",
+                    "done": true
+                }
+            ],
+            "subtasks_defined": true,
+            "completed_at": "2026-11-26 12:40",
+            "points_earned": 100
+        },
+        {
+            "id": 1795670971953,
+            "title": "ajnelnjvjr",
+            "description": "Tidak ada deskripsi tambahan.",
+            "created_at": "2026-11-26 12:29",
+            "deadline": "2026-11-27 12:29",
+            "priority": 1,
+            "cat_color": "Belang Telon",
+            "subtasks": [
+                {
+                    "text": "Menulis materi pertama",
+                    "done": true
+                },
+                {
+                    "text": "Menulis materi kedua",
+                    "done": true
+                },
+                {
+                    "text": "Mengerjakan PR/soal",
+                    "done": true
+                }
+            ],
+            "subtasks_defined": true,
+            "completed_at": "2026-11-26 12:55",
+            "points_earned": 100
+        },
+        {
+            "id": 1795671241458,
+            "title": "jauharotul",
+            "description": "Tidak ada deskripsi tambahan.",
+            "created_at": "2026-11-26 12:34",
+            "deadline": "2026-11-27 12:33",
+            "priority": 1,
+            "cat_color": "Putih",
+            "subtasks": [
+                {
+                    "text": "Menulis materi pertama",
+                    "done": true
+                },
+                {
+                    "text": "Menulis materi kedua",
+                    "done": true
+                },
+                {
+                    "text": "Mengerjakan PR/soal",
+                    "done": true
+                }
+            ],
+            "subtasks_defined": true,
+            "completed_at": "2026-11-26 12:55",
+            "points_earned": 100
+        },
+        {
+            "id": 1795670998606,
+            "title": "akksdnvn",
+            "description": "Tidak ada deskripsi tambahan.",
+            "created_at": "2026-11-26 12:29",
+            "deadline": "2026-11-27 12:29",
+            "priority": 1,
+            "cat_color": "Belang Telon",
+            "subtasks": [
+                {
+                    "text": "Menulis materi pertama",
+                    "done": true
+                },
+                {
+                    "text": "Menulis materi kedua",
+                    "done": true
+                },
+                {
+                    "text": "Mengerjakan PR/soal",
+                    "done": true
+                }
+            ],
+            "subtasks_defined": true,
+            "completed_at": "2026-11-26 12:57",
+            "points_earned": 100
+        },
+        {
+            "id": 1795670946717,
+            "title": "senam",
+            "description": "a",
+            "created_at": "2026-11-26 12:29",
+            "deadline": "2026-11-27 12:28",
+            "priority": 1,
+            "cat_color": "Cokelat Tabby",
+            "subtasks": [
+                {
+                    "text": "Menulis materi pertama",
+                    "done": false
+                },
+                {
+                    "text": "Menulis materi kedua",
+                    "done": false
+                },
+                {
+                    "text": "Mengerjakan PR/soal",
+                    "done": false
+                }
+            ],
+            "subtasks_defined": true,
+            "completed_at": "2026-11-26 13:12",
+            "points_earned": 100
+        },
+        {
+            "id": 1795673405671,
+            "title": "kocak",
+            "description": "Tidak ada deskripsi tambahan.",
+            "created_at": "2026-11-26 13:10",
+            "deadline": "2026-11-27 13:09",
+            "priority": 1,
+            "cat_color": "Cokelat Tabby",
+            "subtasks": [
+                {
+                    "text": "Menulis materi pertama",
+                    "done": true
+                },
+                {
+                    "text": "Menulis materi kedua",
+                    "done": true
+                },
+                {
+                    "text": "Mengerjakan PR/soal",
+                    "done": true
+                }
+            ],
+            "subtasks_defined": true,
+            "completed_at": "2026-11-26 13:32",
+            "points_earned": 100
+        },
+        {
+            "id": 1795671020119,
+            "title": "ranglis",
+            "description": "Tidak ada deskripsi tambahan.",
+            "created_at": "2026-11-26 12:30",
+            "deadline": "2026-11-27 12:30",
+            "priority": 1,
+            "cat_color": "Putih",
+            "subtasks": [
+                {
+                    "text": "Mengambil buku dan alat tulis",
+                    "done": false
+                },
+                {
+                    "text": "Membuka media belajar",
+                    "done": false
+                },
+                {
+                    "text": "Menulis materinya",
+                    "done": false
+                }
+            ],
+            "subtasks_defined": true,
+            "completed_at": "2026-11-26 13:43",
+            "points_earned": 100
+        },
+        {
+            "id": 1795671057323,
+            "title": "polimer",
+            "description": "Tidak ada deskripsi tambahan.",
+            "created_at": "2026-11-26 12:30",
+            "deadline": "2026-11-27 12:30",
+            "priority": 3,
+            "cat_color": "Belang Telon",
+            "subtasks": [
+                {
+                    "text": "Menulis materi pertama",
+                    "done": true
+                },
+                {
+                    "text": "Menulis materi kedua",
+                    "done": false
+                },
+                {
+                    "text": "Mengerjakan PR/soal",
+                    "done": false
+                }
+            ],
+            "subtasks_defined": true,
+            "completed_at": "2026-11-26 13:43",
+            "points_earned": 100
+        },
+        {
+            "id": 1795672750425,
+            "title": "Kalkulus",
+            "description": "menulis",
+            "created_at": "2026-11-26 12:59",
+            "deadline": "2026-11-27 12:58",
+            "priority": 1,
+            "cat_color": "Putih",
+            "subtasks": [
+                {
+                    "text": "Menulis materi pertama",
+                    "done": false
+                },
+                {
+                    "text": "Menulis materi kedua",
+                    "done": false
+                },
+                {
+                    "text": "Mengerjakan PR/soal",
+                    "done": false
+                }
+            ],
+            "subtasks_defined": true,
+            "completed_at": "2026-11-26 13:43",
+            "points_earned": 100
+        },
+        {
+            "id": 1795675225956,
+            "title": "L",
+            "description": "Tidak ada deskripsi tambahan.",
+            "created_at": "2026-11-26 13:40",
+            "deadline": "2026-11-27 13:40",
+            "priority": 1,
+            "cat_color": "Oranye",
+            "subtasks": [
+                {
+                    "text": "Mengambil buku dan alat tulis",
+                    "done": false
+                },
+                {
+                    "text": "Membuka media belajar",
+                    "done": false
+                },
+                {
+                    "text": "Menulis materinya",
+                    "done": false
+                }
+            ],
+            "subtasks_defined": true,
+            "completed_at": "2026-11-26 13:44",
+            "points_earned": 100
+        },
+        {
+            "id": 1795673424987,
+            "title": "aofjkndok",
+            "description": "sfds",
+            "created_at": "2026-11-26 13:10",
+            "deadline": "2026-11-27 13:10",
+            "priority": 1,
+            "cat_color": "Cokelat Tabby",
+            "subtasks": [
+                {
+                    "text": "Menulis materi pertama",
+                    "done": false
+                },
+                {
+                    "text": "Menulis materi kedua",
+                    "done": false
+                },
+                {
+                    "text": "Mengerjakan PR/soal",
+                    "done": false
+                }
+            ],
+            "subtasks_defined": true,
+            "completed_at": "2026-11-26 13:45",
+            "points_earned": 100
+        },
+        {
+            "id": 1795673437323,
+            "title": "afkhdijsbvb",
+            "description": "Tidak ada deskripsi tambahan.",
+            "created_at": "2026-11-26 13:10",
+            "deadline": "2026-11-27 13:10",
+            "priority": 1,
+            "cat_color": "Cokelat Tabby",
+            "subtasks": [
+                {
+                    "text": "Menulis materi pertama",
+                    "done": false
+                },
+                {
+                    "text": "Menulis materi kedua",
+                    "done": false
+                },
+                {
+                    "text": "Mengerjakan PR/soal",
+                    "done": false
+                }
+            ],
+            "subtasks_defined": true,
+            "completed_at": "2026-11-26 13:45",
+            "points_earned": 100
+        },
+        {
+            "id": 1795673470797,
+            "title": "wmaslkda",
+            "description": "Tidak ada deskripsi tambahan.",
+            "created_at": "2026-11-26 13:11",
+            "deadline": "2026-11-27 13:10",
+            "priority": 1,
+            "cat_color": "Hitam-Putih",
+            "subtasks": [
+                {
+                    "text": "Mengambil buku dan alat tulis",
+                    "done": false
+                },
+                {
+                    "text": "Membuka media belajar",
+                    "done": false
+                },
+                {
+                    "text": "Menulis materinya",
+                    "done": false
+                }
+            ],
+            "subtasks_defined": true,
+            "completed_at": "2026-11-26 13:45",
+            "points_earned": 100
+        },
+        {
+            "id": 1795674526874,
+            "title": "dgkdd",
+            "description": "Tidak ada deskripsi tambahan.",
+            "created_at": "2026-11-26 13:28",
+            "deadline": "2026-11-27 13:17",
+            "priority": 2,
+            "cat_color": "Belang Telon",
+            "subtasks": [
+                {
+                    "text": "Menulis materi pertama",
+                    "done": false
+                },
+                {
+                    "text": "Menulis materi kedua",
+                    "done": false
+                },
+                {
+                    "text": "Mengerjakan PR/soal",
+                    "done": false
+                }
+            ],
+            "subtasks_defined": true,
+            "completed_at": "2026-11-26 13:45",
+            "points_earned": 100
+        },
+        {
+            "id": 1795675303024,
+            "title": "N",
+            "description": "Tidak ada deskripsi tambahan.",
+            "created_at": "2026-11-26 13:41",
+            "deadline": "2026-11-27 13:41",
+            "priority": 1,
+            "cat_color": "Abu-abu",
+            "subtasks": [
+                {
+                    "text": "Mengambil buku dan alat tulis",
+                    "done": false
+                },
+                {
+                    "text": "Membuka media belajar",
+                    "done": false
+                },
+                {
+                    "text": "Menulis materinya",
+                    "done": false
+                }
+            ],
+            "subtasks_defined": true,
+            "completed_at": "2026-11-26 16:05",
+            "points_earned": 100
+        },
+        {
+            "id": 1795674858342,
+            "title": "d",
+            "description": "Tidak ada deskripsi tambahan.",
+            "created_at": "2026-11-26 13:34",
+            "deadline": "2026-11-27 13:34",
+            "priority": 1,
+            "cat_color": "Cokelat Tabby",
+            "subtasks": [
+                {
+                    "text": "Mengambil buku dan alat tulis",
+                    "done": true
+                },
+                {
+                    "text": "Membuka media belajar",
+                    "done": true
+                },
+                {
+                    "text": "Menulis materinya",
+                    "done": true
+                }
+            ],
+            "subtasks_defined": true,
+            "completed_at": "2026-11-26 16:07",
+            "points_earned": 100
+        },
+        {
+            "id": 1795674801009,
+            "title": "a",
+            "description": "Tidak ada deskripsi tambahan.",
+            "created_at": "2026-11-26 13:33",
+            "deadline": "2026-11-27 13:33",
+            "priority": 1,
+            "cat_color": "Hitam",
+            "subtasks": [
+                {
+                    "text": "Menulis materi pertama",
+                    "done": false
+                },
+                {
+                    "text": "Menulis materi kedua",
+                    "done": false
+                },
+                {
+                    "text": "Mengerjakan PR/soal",
+                    "done": false
+                }
+            ],
+            "subtasks_defined": true,
+            "completed_at": "2026-11-26 17:31",
+            "points_earned": 100
+        },
+        {
+            "id": 1795674901610,
+            "title": "e",
+            "description": "Tidak ada deskripsi tambahan.",
+            "created_at": "2026-11-26 13:35",
+            "deadline": "2026-11-27 13:34",
+            "priority": 1,
+            "cat_color": "Siam",
+            "subtasks": [
+                {
+                    "text": "Mengambil buku dan alat tulis",
+                    "done": true
+                },
+                {
+                    "text": "Membuka media belajar",
+                    "done": true
+                },
+                {
+                    "text": "Menulis materinya",
+                    "done": true
+                }
+            ],
+            "subtasks_defined": true,
+            "completed_at": "2026-11-26 17:31",
+            "points_earned": 100
+        },
+        {
+            "id": 1795674818979,
+            "title": "b",
+            "description": "Tidak ada deskripsi tambahan.",
+            "created_at": "2026-11-26 13:33",
+            "deadline": "2026-11-27 13:33",
+            "priority": 1,
+            "cat_color": "Oranye",
+            "subtasks": [
+                {
+                    "text": "Menulis materi pertama",
+                    "done": false
+                },
+                {
+                    "text": "Menulis materi kedua",
+                    "done": false
+                },
+                {
+                    "text": "Mengerjakan PR/soal",
+                    "done": false
+                }
+            ],
+            "subtasks_defined": true,
+            "completed_at": "2026-11-26 17:33",
+            "points_earned": 100
+        },
+        {
+            "id": 1795674835989,
+            "title": "c",
+            "description": "Tidak ada deskripsi tambahan.",
+            "created_at": "2026-11-26 13:33",
+            "deadline": "2026-11-27 13:33",
+            "priority": 1,
+            "cat_color": "Cokelat Tabby",
+            "subtasks": [
+                {
+                    "text": "Menulis materi pertama",
+                    "done": false
+                },
+                {
+                    "text": "Menulis materi kedua",
+                    "done": false
+                },
+                {
+                    "text": "Mengerjakan PR/soal",
+                    "done": false
+                }
+            ],
+            "subtasks_defined": true,
+            "completed_at": "2026-11-26 17:34",
+            "points_earned": 100
+        },
+        {
+            "id": 1795675037141,
+            "title": "J",
+            "description": "Tidak ada deskripsi tambahan.",
+            "created_at": "2026-11-26 13:37",
+            "deadline": "2026-11-27 13:37",
+            "priority": 1,
+            "cat_color": "Kuning-Putih",
+            "subtasks": [
+                {
+                    "text": "Mengambil buku dan alat tulis",
+                    "done": true
+                },
+                {
+                    "text": "Membuka media belajar",
+                    "done": false
+                },
+                {
+                    "text": "Menulis materinya",
+                    "done": false
+                }
+            ],
+            "subtasks_defined": true,
+            "completed_at": "2026-11-26 17:34",
+            "points_earned": 100
+        },
+        {
+            "id": 1795674967936,
+            "title": "F",
+            "description": "Tidak ada deskripsi tambahan.",
+            "created_at": "2026-11-26 13:36",
+            "deadline": "2026-11-27 13:36",
+            "priority": 1,
+            "cat_color": "Oranye",
+            "subtasks": [
+                {
+                    "text": "Mengambil buku dan alat tulis",
+                    "done": false
+                },
+                {
+                    "text": "Membuka media belajar",
+                    "done": false
+                },
+                {
+                    "text": "Menulis materinya",
+                    "done": false
+                }
+            ],
+            "subtasks_defined": true,
+            "completed_at": "2026-11-26 17:34",
+            "points_earned": 100
+        },
+        {
+            "id": 1795674982594,
+            "title": "g",
+            "description": "Tidak ada deskripsi tambahan.",
+            "created_at": "2026-11-26 13:36",
+            "deadline": "2026-11-27 13:36",
+            "priority": 1,
+            "cat_color": "Hitam-Putih",
+            "subtasks": [
+                {
+                    "text": "Mengambil buku dan alat tulis",
+                    "done": false
+                },
+                {
+                    "text": "Membuka media belajar",
+                    "done": false
+                },
+                {
+                    "text": "Menulis materinya",
+                    "done": false
+                }
+            ],
+            "subtasks_defined": true,
+            "completed_at": "2026-11-26 17:35",
+            "points_earned": 100
+        },
+        {
+            "id": 1795675249307,
+            "title": "M",
+            "description": "Tidak ada deskripsi tambahan.",
+            "created_at": "2026-11-26 13:40",
+            "deadline": "2026-11-27 13:40",
+            "priority": 1,
+            "cat_color": "Belang Telon",
+            "subtasks": [
+                {
+                    "text": "Mengambil buku dan alat tulis",
+                    "done": false
+                },
+                {
+                    "text": "Membuka media belajar",
+                    "done": false
+                },
+                {
+                    "text": "Menulis materinya",
+                    "done": false
+                }
+            ],
+            "subtasks_defined": true,
+            "completed_at": "2026-11-26 17:35",
+            "points_earned": 100
+        },
+        {
+            "id": 1795675002876,
+            "title": "h",
+            "description": "Tidak ada deskripsi tambahan.",
+            "created_at": "2026-11-26 13:36",
+            "deadline": "2026-11-27 13:36",
+            "priority": 1,
+            "cat_color": "Belang Telon",
+            "subtasks": [
+                {
+                    "text": "Mengambil buku dan alat tulis",
+                    "done": false
+                },
+                {
+                    "text": "Membuka media belajar",
+                    "done": false
+                },
+                {
+                    "text": "Menulis materinya",
+                    "done": false
+                }
+            ],
+            "subtasks_defined": true,
+            "completed_at": "2026-11-26 17:35",
+            "points_earned": 100
+        },
+        {
+            "id": 1795675014499,
+            "title": "I",
+            "description": "Tidak ada deskripsi tambahan.",
+            "created_at": "2026-11-26 13:36",
+            "deadline": "2026-11-27 13:36",
+            "priority": 1,
+            "cat_color": "Hitam-Putih",
+            "subtasks": [
+                {
+                    "text": "Mengambil buku dan alat tulis",
+                    "done": false
+                },
+                {
+                    "text": "Membuka media belajar",
+                    "done": false
+                },
+                {
+                    "text": "Menulis materinya",
+                    "done": false
+                }
+            ],
+            "subtasks_defined": true,
+            "completed_at": "2026-11-26 17:35",
+            "points_earned": 100
+        },
+        {
+            "id": 1795675068419,
+            "title": "K",
+            "description": "Tidak ada deskripsi tambahan.",
+            "created_at": "2026-11-26 13:37",
+            "deadline": "2026-11-27 13:37",
+            "priority": 1,
+            "cat_color": "Cokelat Tabby",
+            "subtasks": [
+                {
+                    "text": "Mengambil buku dan alat tulis",
+                    "done": false
+                },
+                {
+                    "text": "Membuka media belajar",
+                    "done": false
+                },
+                {
+                    "text": "Menulis materinya",
+                    "done": false
+                }
+            ],
+            "subtasks_defined": true,
+            "completed_at": "2026-11-26 17:35",
+            "points_earned": 100
+        },
+        {
+            "id": 1795863851738,
+            "title": "Contoh",
+            "description": "Tidak ada deskripsi tambahan.",
+            "created_at": "2026-11-28 18:04",
+            "deadline": "2026-11-29 18:04",
+            "priority": 1,
+            "cat_color": "Hitam",
+            "subtasks": [
+                {
+                    "text": "Menulis materi pertama",
+                    "done": true
+                },
+                {
+                    "text": "Menulis materi kedua",
+                    "done": false
+                },
+                {
+                    "text": "Mengerjakan PR/soal",
+                    "done": false
+                }
+            ],
+            "subtasks_defined": true,
+            "completed_at": "2026-11-28 18:05",
+            "points_earned": 100
+        },
+        {
+            "id": 1795865930549,
+            "title": "ranglis",
+            "description": "2 soal",
+            "created_at": "2026-11-28 18:38",
+            "deadline": "2026-11-29 18:36",
+            "priority": 1,
+            "cat_color": "Kuning-Oren",
+            "subtasks": [
+                {
+                    "text": "Mengambil buku dan alat tulis",
+                    "done": true
+                },
+                {
+                    "text": "Membuka media belajar",
+                    "done": true
+                },
+                {
+                    "text": "Menulis materinya",
+                    "done": true
+                }
+            ],
+            "subtasks_defined": true,
+            "completed_at": "2026-11-28 18:40",
+            "points_earned": 100
+        },
+        {
+            "id": 1795863983655,
+            "title": "percobaan",
+            "description": "a",
+            "created_at": "2026-11-28 18:06",
+            "deadline": "2026-11-29 18:05",
+            "priority": 1,
+            "cat_color": "Belang Telon",
+            "subtasks": [
+                {
+                    "text": "Menulis materi pertama",
+                    "done": true
+                },
+                {
+                    "text": "Menulis materi kedua",
+                    "done": false
+                },
+                {
+                    "text": "Mengerjakan PR/soal",
+                    "done": false
+                }
+            ],
+            "subtasks_defined": true,
+            "completed_at": "2026-11-28 18:45",
+            "points_earned": 100
+        },
+        {
+            "id": 1795866366367,
+            "title": "ji",
+            "description": "Tidak ada deskripsi tambahan.",
+            "created_at": "2026-11-28 18:46",
+            "deadline": "2026-11-29 18:45",
+            "priority": 1,
+            "cat_color": "Hitam",
+            "subtasks": [
+                {
+                    "text": "Menulis materi pertama",
+                    "done": true
+                },
+                {
+                    "text": "Menulis materi kedua",
+                    "done": true
+                },
+                {
+                    "text": "Mengerjakan PR/soal",
+                    "done": true
+                }
+            ],
+            "subtasks_defined": true,
+            "completed_at": "2026-11-28 18:56",
+            "points_earned": 100
+        },
+        {
+            "id": 1795921425886,
+            "title": "k",
+            "description": "Tidak ada deskripsi tambahan.",
+            "created_at": "2026-11-29 10:03",
+            "deadline": "2026-11-30 10:03",
+            "priority": 1,
+            "cat_color": "Cokelat Tabby",
+            "subtasks": [
+                {
+                    "text": "Menulis materi pertama",
+                    "done": true
+                },
+                {
+                    "text": "Menulis materi kedua",
+                    "done": true
+                },
+                {
+                    "text": "Mengerjakan PR/soal",
+                    "done": true
+                }
+            ],
+            "subtasks_defined": true,
+            "completed_at": "2026-11-29 10:14",
+            "points_earned": 100
+        },
+        {
+            "id": 1795689727041,
+            "title": "Rangkaian Listrik",
+            "description": "Mengerjakan Soal PPT slide minggu ke-12 (L01) dan mgg ke-13 (L05)",
+            "created_at": "2026-11-26 17:42",
+            "deadline": "2026-12-01 13:00",
+            "priority": 3,
+            "cat_color": "Kuning-Putih",
+            "subtasks": [
+                {
+                    "text": "Mengambil buku dan alat tulis",
+                    "done": true
+                },
+                {
+                    "text": "Mengerjakan soal L01 mgg ke 12",
+                    "done": true
+                },
+                {
+                    "text": "Mengerjakan soal L05 mgg ke 13",
+                    "done": true
+                }
+            ],
+            "subtasks_defined": true,
+            "completed_at": "2026-12-01 11:48",
+            "points_earned": 100
+        },
+        {
+            "id": 1796100601183,
+            "title": "trying",
+            "description": "Tidak ada deskripsi tambahan.",
+            "created_at": "2026-12-01 11:50",
+            "deadline": "2026-12-02 11:49",
+            "priority": 1,
+            "cat_color": "Abu-abu",
+            "custom_reply": "sudah jauh-jauh mengantar sampai ke kamarlllll",
+            "subtasks": [
+                {
+                    "text": "Menulis materi pertama",
+                    "done": true
+                },
+                {
+                    "text": "Menulis materi kedua",
+                    "done": true
+                },
+                {
+                    "text": "Mengerjakan PR/soal",
+                    "done": true
+                }
+            ],
+            "subtasks_defined": true,
+            "completed_at": "2026-12-01 19:26",
+            "points_earned": 100
+        },
+        {
+            "id": 1796127997837,
+            "title": "kocak",
+            "description": "Tidak ada deskripsi tambahan.",
+            "created_at": "2026-12-01 19:26",
+            "deadline": "2026-12-02 19:26",
+            "priority": 1,
+            "cat_color": "Kuning-Oren",
+            "custom_reply": "semoga rezekinya lancar terus ya pak",
+            "subtasks": [
+                {
+                    "text": "Menulis materi pertama",
+                    "done": true
+                },
+                {
+                    "text": "Menulis materi kedua",
+                    "done": true
+                },
+                {
+                    "text": "Mengerjakan PR/soal",
+                    "done": true
+                }
+            ],
+            "subtasks_defined": true,
+            "completed_at": "2026-12-01 21:14",
+            "points_earned": 100
+        },
+        {
+            "id": 1796134794809,
+            "title": "Rangkaian Listrik",
+            "description": "Mempelajari Latihan soal dari Pak Michael",
+            "created_at": "2026-12-01 21:19",
+            "deadline": "2026-12-07 07:00",
+            "priority": 3,
+            "cat_color": "Kuning-Putih",
+            "custom_reply": "Subscribe Channel Jauharotul Widad Elzachwa",
+            "subtasks": [
+                {
+                    "text": "Menulis materi gampang",
+                    "done": true
+                },
+                {
+                    "text": "Menulis materi kedua",
+                    "done": true
+                },
+                {
+                    "text": "Mengerjakan PR/soal",
+                    "done": true
+                }
+            ],
+            "subtasks_defined": true,
+            "completed_at": "2026-12-01 21:27",
+            "points_earned": 100
+        }
+    ],
+    "overdue_tasks": [
+        {
+            "id": 1795669438927,
+            "title": "Kalkulus",
+            "description": "a",
+            "created_at": "2026-11-26 12:03",
+            "deadline": "2026-11-26 12:05",
+            "priority": 1,
+            "cat_color": "Belang Telon",
+            "subtasks": [
+                {
+                    "text": "ada",
+                    "done": false
+                },
+                {
+                    "text": "ada",
+                    "done": false
+                },
+                {
+                    "text": "ada",
+                    "done": false
+                }
+            ],
+            "subtasks_defined": true,
+            "is_overdue": true,
+            "overdue_start": "2026-11-26T12:05:00.001343",
+            "scratch_triggered": true,
+            "picked_up_at": "2026-11-26 12:05"
+        },
+        {
+            "id": 1795683846395,
+            "title": "Laprak modul 8",
+            "description": "mengerjakan laprak C++",
+            "created_at": "2026-11-26 16:04",
+            "deadline": "2026-11-26 17:00",
+            "priority": 4,
+            "cat_color": "Abu-abu",
+            "subtasks": [
+                {
+                    "text": "Mengambil buku dan alat tulis",
+                    "done": false
+                },
+                {
+                    "text": "Membuka media belajar",
+                    "done": false
+                },
+                {
+                    "text": "Menulis materinya",
+                    "done": false
+                }
+            ],
+            "subtasks_defined": true,
+            "is_overdue": true,
+            "overdue_start": "2026-11-26T17:29:48.273941",
+            "scratch_triggered": true,
+            "picked_up_at": "2026-11-26 17:30"
+        },
+        {
+            "id": 1795690741282,
+            "title": "Teknologi Informasi",
+            "description": "Mengerjakan Cisco Learning Academy yang checkpoint 50 soal",
+            "created_at": "2026-11-26 17:59",
+            "deadline": "2026-11-29 07:00",
+            "priority": 1,
+            "cat_color": "Hitam",
+            "subtasks": [
+                {
+                    "text": "Membuka Cisco networking Academy",
+                    "done": false
+                },
+                {
+                    "text": "mengerjakan 25 soalnya",
+                    "done": false
+                },
+                {
+                    "text": "menyelesaikan 25 soal sisanya",
+                    "done": false
+                }
+            ],
+            "subtasks_defined": true,
+            "is_overdue": true,
+            "overdue_start": "2026-11-29T10:00:05.632318",
+            "scratch_triggered": true,
+            "picked_up_at": "2026-11-29 10:00"
+        },
+        {
+            "id": 1795690359428,
+            "title": "Latihan UAS kalkulus",
+            "description": "Mempelajari apa yang telah di ajarkan oleh pak Bambang 5 Soal sesuai sub bab materi integral",
+            "created_at": "2026-11-26 17:52",
+            "deadline": "2026-11-30 07:00",
+            "priority": 3,
+            "cat_color": "Kuning-Oren",
+            "subtasks": [
+                {
+                    "text": "Membaca keseluruhan materi (Skimming)",
+                    "done": false
+                },
+                {
+                    "text": "Mencoba mengerjakan contoh soal",
+                    "done": false
+                },
+                {
+                    "text": "minta AI membuatkan soal, lalu kerjakan sendiri",
+                    "done": false
+                }
+            ],
+            "subtasks_defined": true,
+            "is_overdue": true,
+            "overdue_start": "2026-11-30T11:12:11.153738",
+            "scratch_triggered": true,
+            "picked_up_at": "2026-11-30 11:12"
+        },
+        {
+            "id": 1795691028811,
+            "title": "Laprak Modul 8",
+            "description": "Mengerjakan laprak modul 8",
+            "created_at": "2026-11-26 18:03",
+            "deadline": "2026-11-30 23:59",
+            "priority": 1,
+            "cat_color": "Oranye",
+            "subtasks": [
+                {
+                    "text": "Membuka contoh langkah kerja modul 8 C++",
+                    "done": true
+                },
+                {
+                    "text": "Mengetik langkah langkah nya ke dalam laprak",
+                    "done": true
+                },
+                {
+                    "text": "Menambahkan Gambar dan Caption",
+                    "done": false
+                }
+            ],
+            "subtasks_defined": true,
+            "is_overdue": true,
+            "overdue_start": "2026-12-01T11:46:58.891624",
+            "scratch_triggered": true,
+            "picked_up_at": "2026-12-01 11:47"
+        },
+        {
+            "id": 1795691560591,
+            "title": "Pemrograman Dasar",
+            "description": "Mengerjakan Oracle Academy sampe 100 persen semwa",
+            "created_at": "2026-11-26 18:12",
+            "deadline": "2026-12-01 07:30",
+            "priority": 3,
+            "cat_color": "Oranye",
+            "subtasks": [
+                {
+                    "text": "Mengerjakan 1 bab",
+                    "done": true
+                },
+                {
+                    "text": "mengerjakan 2 bab",
+                    "done": true
+                },
+                {
+                    "text": "mengerjakan 3 bab",
+                    "done": false
+                }
+            ],
+            "subtasks_defined": true,
+            "is_overdue": true,
+            "overdue_start": "2026-12-01T11:46:58.891624",
+            "scratch_triggered": true,
+            "picked_up_at": "2026-12-01 11:47"
+        },
+        {
+            "id": 1795689951942,
+            "title": "Rangkaian Listrik Latihan UAS",
+            "description": "Ngapain ya? Ya belajar",
+            "created_at": "2026-11-26 17:45",
+            "deadline": "2026-12-01 13:00",
+            "priority": 3,
+            "cat_color": "Kuning-Oren",
+            "subtasks": [
+                {
+                    "text": "menulis materi yang akan dipelajari",
+                    "done": false
+                },
+                {
+                    "text": "mempelajari,menulis dan latihan soal 1/2 materi",
+                    "done": false
+                },
+                {
+                    "text": "Mempelajari,menulis dan latsol 1/2 materinya lag",
+                    "done": false
+                }
+            ],
+            "subtasks_defined": true,
+            "is_overdue": true,
+            "overdue_start": "2026-12-01T19:08:12.736968",
+            "scratch_triggered": true,
+            "picked_up_at": "2026-12-01 19:08"
+        }
+    ]
+}
